@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZARA LUXE — Revista de Moda | Colecciones & Estilo</title>
+    
+    <!-- VINCULAR CSS EXTERNO -->
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="loader-logo">ZARA<span style="color:#b8963e;">LUXE</span></div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#" class="logo">ZARA<span>LUXE</span></a>
+            <button class="menu-hamburguesa" id="btnMenu" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#deportiva">Deportiva</a></li>
+                <li><a href="#zapatos">Zapatos</a></li>
+                <li><a href="#accesorios">Accesorios</a></li>
+                <li><a href="#bolsos">Bolsos</a></li>
+                <li><a href="#revista">Revista</a></li>
+                <!-- SELECTOR DE MONEDA -->
+                <li class="selector-moneda">
+                    <select id="selectMoneda" aria-label="Cambiar moneda">
+                        <option value="EUR">€ EUR</option>
+                        <option value="USD">$ USD</option>
+                        <option value="GTQ">Q GTQ</option>
+                    </select>
+                </li>
+                <li><a href="#comentarios" class="btn-destacado">Comentar</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- HERO SLIDER -->
+    <section class="hero" id="inicio">
+        <div class="hero-slide activo" data-index="0">
+            <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1600&q=80" alt="Colección Otoño Invierno Zara" loading="eager">
+            <div class="hero-contenido">
+                <span class="etiqueta">Nueva Colección</span>
+                <h1>Otoño Invierno</h1>
+                <p>Descubre la elegancia atemporal con la nueva colección de Zara Luxe. Prendas que trascienden temporadas.</p>
+                <a href="#deportiva" class="btn-hero">Explorar Colección</a>
+            </div>
+        </div>
+        <div class="hero-slide" data-index="1">
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600&q=80" alt="Colección Primavera Verano" loading="lazy">
+            <div class="hero-contenido">
+                <span class="etiqueta">Primavera Verano 2026</span>
+                <h1>Ligereza Pura</h1>
+                <p>Colores vibrantes, tejidos fluidos y siluetas que abrazan la temporada más esperada.</p>
+                <a href="#bolsos" class="btn-hero">Ver Más</a>
+            </div>
+        </div>
+        <div class="hero-slide" data-index="2">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1600&q=80" alt="Edición Limitada Zara" loading="lazy">
+            <div class="hero-contenido">
+                <span class="etiqueta">Edición Limitada</span>
+                <h1>Alta Costura</h1>
+                <p>Piezas exclusivas inspiradas en las pasarelas de Milán y París. Solo para conocedores.</p>
+                <a href="#accesorios" class="btn-hero">Descubrir</a>
+            </div>
+        </div>
+        <div class="hero-controles">
+            <button id="heroPrev" aria-label="Anterior">&#10094;</button>
+            <button id="heroNext" aria-label="Siguiente">&#10095;</button>
+        </div>
+        <div class="hero-indicadores" id="heroIndicadores">
+            <span class="activo" data-index="0"></span>
+            <span data-index="1"></span>
+            <span data-index="2"></span>
+        </div>
+    </section>
+
+    <!-- ROPA DEPORTIVA -->
+    <section class="seccion" id="deportiva">
+        <div class="seccion-titulo">
+            <span class="subtitulo">Athleisure</span>
+            <h2>Ropa Deportiva</h2>
+            <div class="linea"></div>
+        </div>
+        <div class="grid-productos" id="gridDeportiva"></div>
+    </section>
+
+    <!-- ZAPATOS -->
+    <section class="seccion" id="zapatos" style="background:#fafaf8;">
+        <div class="seccion-titulo">
+            <span class="subtitulo">Footwear</span>
+            <h2>Zapatos</h2>
+            <div class="linea"></div>
+        </div>
+        <div class="grid-productos" id="gridZapatos"></div>
+    </section>
+
+    <!-- BANNER PROMO -->
+    <div class="banner-promo">
+        <div class="contenido-promo">
+            <h2>30% de Descuento</h2>
+            <p>En toda la colección de temporada · Solo por tiempo limitado</p>
+            <div class="codigo">LUXE30</div>
+            <p style="font-size:0.7rem;margin-top:0.8rem;">Válido hasta agotar existencias</p>
+        </div>
+    </div>
+
+    <!-- ACCESORIOS -->
+    <section class="seccion" id="accesorios">
+        <div class="seccion-titulo">
+            <span class="subtitulo">Details</span>
+            <h2>Accesorios</h2>
+            <div class="linea"></div>
+        </div>
+        <div class="grid-productos" id="gridAccesorios"></div>
+    </section>
+
+    <!-- BOLSOS -->
+    <section class="seccion" id="bolsos" style="background:#fafaf8;">
+        <div class="seccion-titulo">
+            <span class="subtitulo">Bags</span>
+            <h2>Bolsos</h2>
+            <div class="linea"></div>
+        </div>
+        <div class="grid-productos" id="gridBolsos"></div>
+    </section>
+
+    <!-- VIDEO PROMO -->
+    <section class="video-seccion">
+        <h3>Zara Luxe · Campaña 2026</h3>
+        <div class="wrap-video">
+            <iframe
+                src="https://www.youtube.com/embed/0VqTwnAuHws?autoplay=0&mute=0&controls=1&modestbranding=1&rel=0"
+                title="Zara Campaign Video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- BUSCADOR DE ARTÍCULOS -->
+    <section class="buscador-wrap" id="revista">
+        <h3>Revista · Buscador de Artículos</h3>
+        <p>Encuentra artículos sobre moda, tendencias y colecciones Zara Luxe</p>
+        <div class="buscador-input-grupo">
+            <input type="text" id="inputBusqueda" placeholder="Ej: 'tendencia', 'verano', 'deportiva', 'bolsos'..." autocomplete="off">
+            <button id="btnBuscar">Buscar</button>
+        </div>
+        <div class="resultados-busqueda" id="resultadosBusqueda">
+            <p style="text-align:center;color:#888;padding:1rem;">Escribe algo para buscar artículos...</p>
+        </div>
+    </section>
+
+    <!-- COMENTARIOS -->
+    <section class="comentarios-seccion" id="comentarios">
+        <div class="contenedor-comentarios">
+            <div class="seccion-titulo">
+                <span class="subtitulo">Tu Opinión</span>
+                <h2>Comentarios</h2>
+                <div class="linea"></div>
+                <p style="margin-top:1rem;font-size:0.8rem;color:#888;">Los comentarios se eliminan automáticamente tras <strong id="tiempoConfig">30</strong> segundos.</p>
+            </div>
+            <div class="form-comentario" id="formComentario">
+                <input type="text" id="nombreComentario" placeholder="Tu nombre" maxlength="40">
+                <input type="text" id="articuloComentario" placeholder="Artículo (ej: 'Zapatos de cuero')" maxlength="50">
+                <textarea id="textoComentario" placeholder="¿Qué te pareció el artículo? Escribe tu opinión..." maxlength="300"></textarea>
+                <button id="btnEnviarComentario">Publicar Comentario</button>
+            </div>
+            <ul class="lista-comentarios" id="listaComentarios"></ul>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h4>Zara Luxe</h4>
+                <ul>
+                    <li><a href="#">Sobre Nosotros</a></li>
+                    <li><a href="#">Tiendas</a></li>
+                    <li><a href="#">Sostenibilidad</a></li>
+                    <li><a href="#">Trabaja con nosotros</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Ayuda</h4>
+                <ul>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                    <li><a href="#">Envíos</a></li>
+                    <li><a href="#">Devoluciones</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacidad</a></li>
+                    <li><a href="#">Términos</a></li>
+                    <li><a href="#">Cookies</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Síguenos</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">TikTok</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">© 2026 ZARA LUXE · Revista Interactiva de Moda · Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- TOAST -->
+    <div id="toastContainer"></div>
+
+    <!-- VINCULAR JAVASCRIPT EXTERNO -->
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
